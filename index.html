@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB DE LORENA</title>
+</head> 
+<body>
+    
+    <h1>LORENA RODRIGUEZ ZORRILLA</h1>
+
+    
+    <P id="descripción">Soy estudiante de Derecho en la Universidad Cientifica del Sur</P>
+
+    
+    <h2> MIS INTERESES </h2>
+    <Ul>
+        <li>Profesional</li>
+        <li>Ser bilingue</li>
+        <li>Estudiar Moda</li>
+        <li>Ser exitoso</li>
+    </Ul>
+
+    
+    <p>MI WEB FAVORITA ES: 
+        <a href="https://sl1nk.com/ombcyn1" target="_blank">ARUMA
+        </a>
+    </p>
+
+    
+    <button onclick="cambiarTexto()">cambiar descripción</button>
+
+    
+    <script> 
+        
+            
+        function cambiarTexto(){
+            document.getElementById("descripción").innerText ="Soy proactiva, responsable y atenta";
+        }
+    </script>
+
+</body>
+<style>
+    body{
+        background-color: #0a192f;
+        font-family: Arial, sans-serif;
+        color: #ffe07c;
+        text-align: center;
+        margin: 0;
+        padding: 20px;
+    }
+    h1{
+        color: #ff8f8f;
+    }
+    p{
+        font-size: 18px;
+        margin: 15px 0; 
+    }
+    ul{
+        list-style-type:none;
+        padding: 0;
+        margin: 0;
+    }
+    li{
+        margin: 15px 0;
+    }
+    a{
+        color: rgb(245, 79, 93);
+        text-decoration: none;
+        font-weight: bold;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+    button{
+        margin-top: 20px;
+        padding: 10px 15px;
+        background-color: beige;
+        color: black;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+
+    }
+    button:hover{
+        background-color: #219550;
+    }
+
+</style>
+</html>
